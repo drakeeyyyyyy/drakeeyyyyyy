@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I'm Drake Dela Cruz! 👋
 
-<!--
-**drakeeyyyyyy/drakeeyyyyyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Information Technology Student | Aspiring Web Developer
 
-Here are some ideas to get you started:
+🩵About Me🩵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am Drake G. Dela Cruz, a Bachelor of Science in Information Technology student at New Era University. I have an interest in web development, programming, and creating websites. I enjoy learning new technologies, improving my coding skills, and developing projects that combine functionality and good design.
+
+🩵Education🩵
+Bachelor of Science in Information Technology
+New Era University
+2025 – Present
+
+🩵Certifications🩵
+Responsive Web Design – freeCodeCamp
+Cisco Digital Certificate
+Oracle – Hour of Voyage
+Hour of Code – Hero's Journey
+
+🩵Skills🩵
+Programming: HTML, CSS, JavaScript, Java
+Database: SQLite
+Tools: Visual Studio Code, GitHub
+
+🩵Contact🩵
+
+LinkedIn: https://www.linkedin.com/in/dela-cruz-drake/
+
+Email: drake.dlcrz27@gmail.com
+
+Always learning, building, and improving. 🚀
