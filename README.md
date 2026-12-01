@@ -1,3 +1,5 @@
+![Drake Dela Cruz](Dela%20Cruz%20Profile.jpg)
+
 Hi, I'm Drake Dela Cruz! 👋
 
 BS Information Technology Student | Aspiring Web Developer
